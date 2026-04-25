@@ -28,7 +28,7 @@ git clone https://github.com/HassanCharaf25/segmentation-client-mall
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
 ```
-3. Ouvrir le fichier `projet_segmentation_client.ipynb` avec un editeur de texte :
+3.Ouvrir le fichier `projet_segmentation_client.ipynb` avec un editeur de texte :
 ```bash
 code projet_segmentation_client.ipynb
 ```
