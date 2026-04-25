@@ -22,15 +22,15 @@ Pour exécuter ce notebook en local :
 
 1.Clonez ce dépôt :
 ```bash
-   git clone https://github.com/HassanCharaf25/segmentation-client-mall
+git clone https://github.com/HassanCharaf25/segmentation-client-mall
 ```
 2.Installer les dépendances nécessaires :
 ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn
+pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 3. Ouvrir le fichier `projet_segmentation_client.ipynb` avec un editeur de texte :
 ```bash
-   code projet_segmentation_client.ipynb
+code projet_segmentation_client.ipynb
 ```
 ## Auteur :
 * **CHARAF Hassan**
